@@ -12,4 +12,6 @@ I run Emnex Ai. I help GitHub projects and small shops get more users.
 - Helped shadcn-echarts with clear README opening and real site pictures: https://github.com/devs-tool/shadcn-echarts/pull/20
 
 ## Work with me
-DM me for a free first look. I will tell you 2 or 3 clear things to fix first. No pressure. Instagram [@emnex_ai](https://instagram.com/emnex_ai)
+Email me for a free first look: emnexai@gmail.com
+Send me your project link. I will tell you 2 or 3 clear things to fix first. No pressure, and you stay in control of what gets published.
+Instagram @emnex_ai
