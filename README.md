@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I am Bodas
 
-<!--
-**lademade40-hub/lademade40-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I run Emnex Ai. I help GitHub projects and small shops get more users.
 
-Here are some ideas to get you started:
+## What I do
+- Clear README that people understand fast
+- Good first screen for your project
+- Simple plan to bring more users
+- Professional website for small shops, with booking and WhatsApp order
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Recent work
+- Helped shadcn-echarts with clear README opening and real site pictures: https://github.com/devs-tool/shadcn-echarts/pull/20
+
+## Work with me
+DM me for a free first look. I will tell you 2 or 3 clear things to fix first. No pressure. Instagram [@emnex_ai](https://instagram.com/emnex_ai)
